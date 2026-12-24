@@ -70,7 +70,7 @@ export const DEMO_PRELOADED_QUESTIONS: QuestionRecord[] = [
           sourceId: 'src_mv_reunification',
           authorityName: 'Migrationsverket',
           title: 'شروط الإعالة والسكن للم شمل الأسرة في السويد',
-          url: 'https://www.migrationsverket.se/privatpersoner/flytta-till-nagon-i-sverige/gifta-sambo-eller-partner.html',
+          url: 'https://www.migrationsverket.se/du-vill-ansoka/bo-med-nagon/bo-med-partner-barn-eller-annan-slakting/bo-med-partner.html',
           reviewedAt: '2026-07-15T10:00:00Z',
           supports: ['شرط السكن المستقل وسعة الغرف', 'شرط الدخل الصافي المتبقي بعد الإيجار']
         }
